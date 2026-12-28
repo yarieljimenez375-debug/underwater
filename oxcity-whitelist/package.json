@@ -1,0 +1,8 @@
+{
+  "name": "underwater-rp-whitelist",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "dependencies": { "@neondatabase/serverless": "^1.0.2" }
+}

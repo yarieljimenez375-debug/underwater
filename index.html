@@ -84,10 +84,11 @@
         }
 
         .nav-logo img {
-            height: 40px;
-            width: auto;
-            border-radius: 8px;
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
             display: block;
+            filter: drop-shadow(0 0 8px rgba(0, 184, 217, .28));
         }
 
         .nav-links {
@@ -165,26 +166,19 @@
         }
 
         .underwater-logo {
-            display: inline-flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: #e8fbff;
-            font-size: 1.35rem;
-            font-weight: 900;
-            letter-spacing: .20em;
-            text-shadow: 0 0 18px var(--accent-glow);
-            line-height: 1.05;
-        }
-        .underwater-logo small {
-            color: var(--primary-blue);
-            font-size: .48em;
-            letter-spacing: .65em;
-            margin-top: 7px;
+            display: block;
+            width: 52px;
+            height: 52px;
+            object-fit: contain;
+            filter: drop-shadow(0 0 8px rgba(0, 184, 217, .28));
         }
         .hero-logo {
-            font-size: clamp(1.8rem, 5vw, 3rem);
-            margin-bottom: 25px;
+            width: clamp(150px, 24vw, 220px);
+            height: clamp(150px, 24vw, 220px);
+            object-fit: contain;
+            display: block;
+            margin: 0 auto 22px;
+            filter: drop-shadow(0 0 14px rgba(0, 184, 217, .22));
         }
 
         .hero h1 {
@@ -554,7 +548,7 @@
     <header>
         <nav class="navbar">
             <div class="nav-logo">
-                <div class="underwater-logo">UNDERWATER<small>ROLEPLAY</small></div>
+                <img class="underwater-logo" src="/logo.gif" alt="UnderWater RP">
             </div>
             <div class="nav-links">
                 <button class="active" onclick="showSection('inicio', this)">
@@ -575,7 +569,7 @@
         <!-- SECCIÓN: INICIO -->
         <section id="inicio" class="section active">
             <div class="hero">
-                <div class="underwater-logo hero-logo">UNDERWATER<small>ROLEPLAY</small></div>
+                <img class="underwater-logo hero-logo" src="/logo.gif" alt="UnderWater RP">
                 <h1>¡UnderWater RP!</h1>
                 <p>
                     ¿Estás listo para sumergirte en un mundo de acción, estrategia y rol serio? En UnderWater RP encontrarás una comunidad comprometida, scripts exclusivos de FiveM y una administración dedicada a brindarte la mejor experiencia de roleplay posible.
